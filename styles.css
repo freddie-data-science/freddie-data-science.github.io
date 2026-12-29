@@ -1,0 +1,47 @@
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
+}
+
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar-title {
+  font-weight: 600;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-size: 2.6rem;
+}
+
+a {
+  color: #315c72;
+}
+
+.btn-primary {
+  background-color: #263f48;
+  border-color: #263f48;
+  color: white;
+}
+
+.quarto-grid-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.quarto-grid-item:hover {
+  transform: translateY(-3px);
+}
+
+.nav-footer {
+  border-top: 1px solid #e5e7eb;
+}
