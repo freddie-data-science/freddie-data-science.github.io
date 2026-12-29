@@ -1,0 +1,33 @@
+
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Freddie Twigg"
+  site-url: https://freddietwigg.github.io
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+      - href: cv.qmd
+        text: CV
+
+    right:
+      - icon: github
+        href: https://github.com/freddietwigg
+
+  page-footer:
+    left: "Freddie Twigg"
+    right: "Melbourne, Australia"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

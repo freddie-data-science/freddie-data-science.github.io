@@ -1,0 +1,31 @@
+
+---
+title: "Curriculum Vitae"
+toc: false
+---
+
+## Professional experience
+
+### Department of Justice and Community Safety
+
+**Specialist – Analysis and Reporting**  
+July 2025 – Present
+
+**Digital Analyst Officer**  
+March 2024 – July 2025
+
+### Quick Release
+
+**Senior Data Analyst**  
+April 2023 – September 2023
+
+**Data Analyst**  
+January 2021 – April 2023
+
+## Education
+
+**Master of Data Science with Distinction**  
+RMIT University
+
+**Bachelor of Arts (Philosophy)**  
+University of Melbourne

@@ -1,0 +1,36 @@
+
+---
+title: "Freddie Twigg"
+subtitle: "Data Science · Analytics · Data Engineering"
+toc: false
+---
+
+I am a Melbourne-based data professional with a
+Master of Data Science from RMIT University and
+a Bachelor of Arts in Philosophy from the
+University of Melbourne.
+
+My professional experience spans enterprise
+analytics, statistical analysis, data modelling
+and the development of end-to-end data solutions.
+
+This website showcases my independent projects,
+technical capabilities and investigations into
+real-world problems.
+
+[Explore my projects](projects.qmd){.btn .btn-primary}
+[About me](about.qmd){.btn .btn-outline-secondary}
+
+---
+
+## Areas of interest
+
+- Statistical analysis and research
+- Machine learning and predictive modelling
+- Data and analytics engineering
+- Commercial and product analytics
+- Data visualisation
+
+## Selected projects
+
+Projects will be published here as they are completed.

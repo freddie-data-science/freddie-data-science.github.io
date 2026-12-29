@@ -1,0 +1,35 @@
+
+---
+title: "About"
+toc: false
+---
+
+## Background
+
+I am a data professional based in Melbourne,
+Australia, with experience developing enterprise
+analytical solutions in the public and private sectors.
+
+My interests extend beyond business intelligence
+into statistical research, machine learning,
+data engineering and the application of quantitative
+methods to complex real-world problems.
+
+## Education
+
+**Master of Data Science with Distinction**  
+RMIT University | 2021–2023  
+
+**Bachelor of Arts (Philosophy)**  
+University of Melbourne | 2016–2020
+
+## Technical capabilities
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, R, SQL |
+| Business intelligence | Power BI, DAX, Power Query |
+| Data modelling | Dimensional and semantic modelling |
+| Data science | Statistics, machine learning |
+| Databases | SQL Server |
+| Visualisation | Power BI, Python, R |
