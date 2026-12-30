@@ -4,28 +4,28 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A collection of independent projects exploring data science, statistics, analytics and data engineering.\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "A collection of independent research and technical projects exploring data science, statistics, machine learning and analytics.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Dynamics of Victoria’s Electricity Market\n\n\n\nPython\n\nSQL\n\nStatistics\n\nMachine Learning\n\n\n\nForecasting electricity demand and investigating wholesale price volatility in Victoria.\n\n\n\nDec 30, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Freddie Twigg",
     "section": "",
-    "text": "Specialist – Analysis and Reporting\nJuly 2025 – Present\nDigital Analyst Officer\nMarch 2024 – July 2025\n\n\n\nSenior Data Analyst\nApril 2023 – September 2023\nData Analyst\nJanuary 2021 – April 2023"
+    "text": "I am a Melbourne-based data professional with a Master of Data Science from RMIT University and a Bachelor of Arts in Philosophy from the University of Melbourne.\nMy professional experience spans enterprise analytics, statistical analysis, data modelling and the development of end-to-end data solutions.\nThis website showcases my independent projects, technical capabilities and investigations into real-world problems.\nExplore my projects About me"
   },
   {
-    "objectID": "cv.html#professional-experience",
-    "href": "cv.html#professional-experience",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Specialist – Analysis and Reporting\nJuly 2025 – Present\nDigital Analyst Officer\nMarch 2024 – July 2025\n\n\n\nSenior Data Analyst\nApril 2023 – September 2023\nData Analyst\nJanuary 2021 – April 2023"
+    "objectID": "index.html#areas-of-interest",
+    "href": "index.html#areas-of-interest",
+    "title": "Freddie Twigg",
+    "section": "Areas of interest",
+    "text": "Areas of interest\n\nStatistical analysis and research\nMachine learning and predictive modelling\nData and analytics engineering\nCommercial and product analytics\nData visualisation"
   },
   {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "Curriculum Vitae",
-    "section": "Education",
-    "text": "Education\nMaster of Data Science with Distinction\nRMIT University\nBachelor of Arts (Philosophy)\nUniversity of Melbourne"
+    "objectID": "index.html#selected-projects",
+    "href": "index.html#selected-projects",
+    "title": "Freddie Twigg",
+    "section": "Selected projects",
+    "text": "Selected projects\nProjects will be published here as they are completed."
   },
   {
     "objectID": "about.html",
@@ -56,24 +56,73 @@
     "text": "Technical capabilities\n\n\n\nArea\nTechnologies\n\n\n\n\nProgramming\nPython, R, SQL\n\n\nBusiness intelligence\nPower BI, DAX, Power Query\n\n\nData modelling\nDimensional and semantic modelling\n\n\nData science\nStatistics, machine learning\n\n\nDatabases\nSQL Server\n\n\nVisualisation\nPower BI, Python, R"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Freddie Twigg",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
     "section": "",
-    "text": "I am a Melbourne-based data professional with a Master of Data Science from RMIT University and a Bachelor of Arts in Philosophy from the University of Melbourne.\nMy professional experience spans enterprise analytics, statistical analysis, data modelling and the development of end-to-end data solutions.\nThis website showcases my independent projects, technical capabilities and investigations into real-world problems.\nExplore my projects About me"
+    "text": "Specialist – Analysis and Reporting\nJuly 2025 – Present\nDigital Analyst Officer\nMarch 2024 – July 2025\n\n\n\nSenior Data Analyst\nApril 2023 – September 2023\nData Analyst\nJanuary 2021 – April 2023"
   },
   {
-    "objectID": "index.html#areas-of-interest",
-    "href": "index.html#areas-of-interest",
-    "title": "Freddie Twigg",
-    "section": "Areas of interest",
-    "text": "Areas of interest\n\nStatistical analysis and research\nMachine learning and predictive modelling\nData and analytics engineering\nCommercial and product analytics\nData visualisation"
+    "objectID": "cv.html#professional-experience",
+    "href": "cv.html#professional-experience",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Specialist – Analysis and Reporting\nJuly 2025 – Present\nDigital Analyst Officer\nMarch 2024 – July 2025\n\n\n\nSenior Data Analyst\nApril 2023 – September 2023\nData Analyst\nJanuary 2021 – April 2023"
   },
   {
-    "objectID": "index.html#selected-projects",
-    "href": "index.html#selected-projects",
-    "title": "Freddie Twigg",
-    "section": "Selected projects",
-    "text": "Selected projects\nProjects will be published here as they are completed."
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\nMaster of Data Science with Distinction\nRMIT University\nBachelor of Arts (Philosophy)\nUniversity of Melbourne"
+  },
+  {
+    "objectID": "projects/victorian-electricity/index.html",
+    "href": "projects/victorian-electricity/index.html",
+    "title": "The Dynamics of Victoria’s Electricity Market",
+    "section": "",
+    "text": "Electricity markets exhibit complex temporal dynamics, with demand and wholesale prices influenced by seasonal patterns, consumer behaviour and market conditions.\nThis project investigates these dynamics within Victoria’s electricity market using historical data from the Australian Energy Market Operator (AEMO)."
+  },
+  {
+    "objectID": "projects/victorian-electricity/index.html#overview",
+    "href": "projects/victorian-electricity/index.html#overview",
+    "title": "The Dynamics of Victoria’s Electricity Market",
+    "section": "",
+    "text": "Electricity markets exhibit complex temporal dynamics, with demand and wholesale prices influenced by seasonal patterns, consumer behaviour and market conditions.\nThis project investigates these dynamics within Victoria’s electricity market using historical data from the Australian Energy Market Operator (AEMO)."
+  },
+  {
+    "objectID": "projects/victorian-electricity/index.html#research-objectives",
+    "href": "projects/victorian-electricity/index.html#research-objectives",
+    "title": "The Dynamics of Victoria’s Electricity Market",
+    "section": "2 Research objectives",
+    "text": "2 Research objectives\n\nIdentify daily, weekly and seasonal demand patterns.\nInvestigate the relationship between demand and price.\nDevelop accurate day-ahead demand forecasts.\nExamine periods of extreme wholesale electricity prices.\nCompare statistical and machine learning approaches."
+  },
+  {
+    "objectID": "projects/victorian-electricity/index.html#data",
+    "href": "projects/victorian-electricity/index.html#data",
+    "title": "The Dynamics of Victoria’s Electricity Market",
+    "section": "3 Data",
+    "text": "3 Data\n\n\n\nAttribute\nDescription\n\n\n\n\nSource\nAEMO\n\n\nRegion\nVictoria (VIC1)\n\n\nPeriod\n2022–2025\n\n\nResolution\nFive minutes\n\n\nVariables\nElectricity demand and wholesale price\n\n\n\nOriginal data source"
+  },
+  {
+    "objectID": "projects/victorian-electricity/index.html#methodology",
+    "href": "projects/victorian-electricity/index.html#methodology",
+    "title": "The Dynamics of Victoria’s Electricity Market",
+    "section": "4 Methodology",
+    "text": "4 Methodology\n\n4.1 Data preparation\nAutomated acquisition, validation and transformation of historical electricity market data.\n\n\n4.2 Exploratory analysis\nThe following chart illustrates changes in average daily electricity demand over the study period.\n\n\n\nDaily electricity demand in Victoria\n\n\n\n\n4.3 Forecasting\nDevelopment and comparison of statistical and machine learning forecasting models.\n\n\n4.4 Evaluation\nChronological out-of-sample validation using appropriate forecasting error metrics."
+  },
+  {
+    "objectID": "projects/victorian-electricity/index.html#results",
+    "href": "projects/victorian-electricity/index.html#results",
+    "title": "The Dynamics of Victoria’s Electricity Market",
+    "section": "5 Results",
+    "text": "5 Results\nAnalysis currently in progress."
+  },
+  {
+    "objectID": "projects/victorian-electricity/index.html#source-code",
+    "href": "projects/victorian-electricity/index.html#source-code",
+    "title": "The Dynamics of Victoria’s Electricity Market",
+    "section": "6 Source code",
+    "text": "6 Source code\nThe complete technical implementation, including data acquisition scripts, analytical notebooks and forecasting models, will be maintained in the accompanying GitHub repository.\nView project repository on GitHub"
   }
 ]

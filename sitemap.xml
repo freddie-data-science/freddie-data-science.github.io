@@ -2,18 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://freddietwigg.github.io/projects.html</loc>
-    <lastmod>2026-12-29T04:43:15.904Z</lastmod>
+    <lastmod>2026-12-30T01:28:42.122Z</lastmod>
   </url>
   <url>
-    <loc>https://freddietwigg.github.io/cv.html</loc>
-    <lastmod>2026-12-29T04:43:06.383Z</lastmod>
+    <loc>https://freddietwigg.github.io/index.html</loc>
+    <lastmod>2026-12-29T04:43:21.729Z</lastmod>
   </url>
   <url>
     <loc>https://freddietwigg.github.io/about.html</loc>
     <lastmod>2026-12-29T04:43:11.244Z</lastmod>
   </url>
   <url>
-    <loc>https://freddietwigg.github.io/index.html</loc>
-    <lastmod>2026-12-29T04:43:21.729Z</lastmod>
+    <loc>https://freddietwigg.github.io/cv.html</loc>
+    <lastmod>2026-12-29T04:43:06.383Z</lastmod>
+  </url>
+  <url>
+    <loc>https://freddietwigg.github.io/projects/victorian-electricity/index.html</loc>
+    <lastmod>2026-12-30T01:35:33.723Z</lastmod>
   </url>
 </urlset>
