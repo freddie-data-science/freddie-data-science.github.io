@@ -5,13 +5,13 @@ listing:
   contents: projects
   type: grid
   sort: "date desc"
-  fields: [image, title, description, categories]
   categories: true
-  sort-ui: false
-  filter-ui: false
+  fields: [image, title, description, categories, date]
+  grid-columns: 2
+  page-size: 12
 toc: false
 ---
 
-A collection of independent projects exploring
-data science, statistics, analytics and
-data engineering.
+A collection of independent research and technical
+projects exploring data science, statistics,
+machine learning and analytics.

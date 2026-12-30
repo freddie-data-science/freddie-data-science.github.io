@@ -1,0 +1,78 @@
+
+---
+title: "The Dynamics of Victoria's Electricity Market"
+description: "Forecasting electricity demand and investigating wholesale price volatility in Victoria."
+author: "Freddie Twigg"
+date: 2026-12-30
+categories: [Python, SQL, Statistics, Machine Learning]
+toc: true
+number-sections: true
+image: daily_demand.png
+---
+
+## Overview
+
+Electricity markets exhibit complex temporal dynamics,
+with demand and wholesale prices influenced by seasonal
+patterns, consumer behaviour and market conditions.
+
+This project investigates these dynamics within
+Victoria's electricity market using historical data
+from the Australian Energy Market Operator (AEMO).
+
+## Research objectives
+
+- Identify daily, weekly and seasonal demand patterns.
+- Investigate the relationship between demand and price.
+- Develop accurate day-ahead demand forecasts.
+- Examine periods of extreme wholesale electricity prices.
+- Compare statistical and machine learning approaches.
+
+## Data
+
+| Attribute | Description |
+|---|---|
+| Source | AEMO |
+| Region | Victoria (VIC1) |
+| Period | 2022–2025 |
+| Resolution | Five minutes |
+| Variables | Electricity demand and wholesale price |
+
+[Original data source](https://aemo.com.au/energy-systems/electricity/national-electricity-market-nem/data-nem/aggregated-data)
+
+## Methodology
+
+### Data preparation
+
+Automated acquisition, validation and transformation
+of historical electricity market data.
+
+### Exploratory analysis
+
+The following chart illustrates changes in average
+daily electricity demand over the study period.
+
+![Daily electricity demand in Victoria](daily_demand.png)
+
+### Forecasting
+
+Development and comparison of statistical and
+machine learning forecasting models.
+
+### Evaluation
+
+Chronological out-of-sample validation using
+appropriate forecasting error metrics.
+
+## Results
+
+Analysis currently in progress.
+
+## Source code
+
+The complete technical implementation, including
+data acquisition scripts, analytical notebooks
+and forecasting models, will be maintained in
+the accompanying GitHub repository.
+
+[View project repository on GitHub](https://github.com/freddie-data-science/victorian-electricity-analysis)
